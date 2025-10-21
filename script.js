@@ -243,5 +243,5 @@ function candyCrushGame() {
     endlessButton.addEventListener("click", () => startGame("endless"));
     timedButton.addEventListener("click", () => startGame("timed"));
     changeModeButton.addEventListener("click", changeMode);
-document.getElementById("dev").innerHTML="<a href='/profile/smarak.png'><img srcc='/profile/smarak.png'style='width:100px;height:100px;'></a><br><div><p style='color:black;background-color:gold;font-size:18px;'><b>DEVELOPED BY: SMARAK</b></p></div>";
+document.getElementById("dev").innerHTML="<a href='/profile/smarak.png'><img src='/profile/smarak.png'style='width:100px;height:100px;border-radius:20px 30px;'></a><br><div><p style='color:black;background-color:gold;font-size:18px;'><b>DEVELOPED BY: SMARAK</b></p></div>";
 }
